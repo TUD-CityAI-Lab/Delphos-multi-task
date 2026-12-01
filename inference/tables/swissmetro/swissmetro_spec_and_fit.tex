@@ -1,0 +1,32 @@
+\begin{table}[ht]
+\centering
+\caption{Best specification identified by Delphos on Swissmetro.}
+\label{tab:swissmetro_spec_and_fit}
+\small
+\begin{tabular}{lcccc}
+\hline
+Modelling term & Included & Taste & Transformation & Interaction \\
+\hline
+ASC         & \checkmark & Specific & --     & Purpose \\
+Travel time & \checkmark & Specific & Log    & Age \\
+Travel cost & \checkmark & Specific & Log    & Age \\
+Headway     & \checkmark & Specific & Linear & Gender \\
+Seat type   & \checkmark & Specific & Log    & Purpose \\
+\hline
+LL($0$) & \multicolumn{4}{r}{-5,558.17} \\
+LL(final) & \multicolumn{4}{r}{-3,702.67} \\
+AIC & \multicolumn{4}{r}{7,485.33} \\
+BIC & \multicolumn{4}{r}{7,749.23} \\
+Rho-squared & \multicolumn{4}{r}{0.33} \\
+Adj.\ Rho-squared & \multicolumn{4}{r}{0.33} \\
+Observations & \multicolumn{4}{r}{5,418} \\
+Number of parameters & \multicolumn{4}{r}{40} \\
+\hline
+\multicolumn{4}{l}{IS-LL per observation -- \cite{bierlaire2001acceptance}} & \multicolumn{1}{r}{-0.789} \\
+\multicolumn{4}{l}{IS-LL per observation -- Delphos} & \multicolumn{1}{r}{-0.683} \\
+\multicolumn{4}{l}{IS-LL per observation -- VNS} & \multicolumn{1}{r}{-0.724} \\
+\multicolumn{4}{l}{OOS-LL per observation -- Delphos} & \multicolumn{1}{r}{-0.565} \\
+\multicolumn{4}{l}{OOS-LL per observation -- VNS} & \multicolumn{1}{r}{-0.664} \\
+\hline
+\end{tabular}
+\end{table}

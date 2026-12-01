@@ -1,0 +1,86 @@
+id: id
+choice: choice
+panel: true
+alternatives:
+  walk:
+    id: 1
+    avail: av_1
+  escoot:
+    id: 2
+    avail: av_2
+  ebike:
+    id: 3
+    avail: av_3
+  car:
+    id: 4
+    avail: av_4
+attributes:
+  time:
+    id: 2
+    mapping:
+      walk: walktime
+      escoot: escoottime
+      ebike: ebiketime
+      car: cartime
+  cost:
+    id: 3
+    mapping:
+      walk: walkcost
+      escoot: escootcost
+      ebike: ebikecost
+      car: carcost
+  safety:
+    id: 6
+    mapping:
+      walk: walkpsafe
+      escoot: escootpsafe
+      ebike: ebikepsafe
+      car: carpsafe
+covariates:
+  gender:
+    id: 1
+    source: gender
+    type: categorical
+    levels:
+      - 0
+      - 1
+  income:
+    id: 2
+    source: income
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+      - 3
+      - 4
+  age:
+    id: 3
+    source: age
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+  car_access:
+    id: 5
+    source: car_own
+    type: categorical
+    levels:
+      - 0
+      - 1
+  education:
+    id: 7
+    source: education
+    type: categorical
+    levels:
+      - 2
+      - 3
+      - 4
+path_choice_dataset: tzouras_2025_formatted.csv
+rewards_path: rewards
+ll_null: -1857.6346219491702
+ll_linear: -1379.2227181313626
+n_obs: 1340
+df_name: Tzouras2025
+

@@ -1,0 +1,31 @@
+\begin{table}[ht]
+\centering
+\caption{Best specification identified by Delphos on Decisions.}
+\label{tab:decisions_spec_and_fit}
+\small
+\begin{tabular}{lcccc}
+\hline
+Modelling term & Included & Taste & Transformation & Interaction \\
+\hline
+ASC                 & \checkmark & Specific & --       & N.\ Car \\
+Travel time         & \checkmark & Specific & Linear   & Gender \\
+Travel cost         & \checkmark & Specific & Linear   & N.\ Car \\
+Out-of-vehicle time & \checkmark & Specific & Box--Cox & -- \\
+\hline
+LL($0$) & \multicolumn{4}{r}{-8,982.79} \\
+LL(final) & \multicolumn{4}{r}{-2,805.13} \\
+AIC & \multicolumn{4}{r}{5,694.25} \\
+BIC & \multicolumn{4}{r}{5,984.92} \\
+Rho-squared & \multicolumn{4}{r}{0.69} \\
+Adj.\ Rho-squared & \multicolumn{4}{r}{0.68} \\
+Observations & \multicolumn{4}{r}{7,485} \\
+Number of parameters & \multicolumn{4}{r}{42} \\
+\hline
+\multicolumn{4}{l}{IS-LL per observation -- \cite{tsoleridis2022deriving}} & \multicolumn{1}{r}{-0.361} \\
+\multicolumn{4}{l}{IS-LL per observation -- Delphos} & \multicolumn{1}{r}{-0.375} \\
+\multicolumn{4}{l}{IS-LL per observation -- VNS} & \multicolumn{1}{r}{-0.396} \\
+\multicolumn{4}{l}{OOS-LL per observation -- Delphos} & \multicolumn{1}{r}{-0.364} \\
+\multicolumn{4}{l}{OOS-LL per observation -- VNS} & \multicolumn{1}{r}{-0.403} \\
+\hline
+\end{tabular}
+\end{table}

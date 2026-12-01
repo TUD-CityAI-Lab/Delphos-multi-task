@@ -1,0 +1,15 @@
+{
+    "total_training_time_seconds": 34018.1457,
+    "nn_training_time_seconds": 201.8295,
+    "mnl_estimation_time_seconds": 549.9199,
+    "nn_rollout_time_seconds": 8486.5784,
+    "other_time_seconds": 33266.3964,
+    "nn_training_time_pct": 0.59,
+    "mnl_estimation_time_pct": 1.62,
+    "nn_rollout_time_pct": 24.95,
+    "episodes": 200000,
+    "rounds": 10000,
+    "learn_steps": 10000,
+    "avg_mnl_time_per_episode": 0.0027,
+    "avg_nn_time_per_update": 0.0202
+}

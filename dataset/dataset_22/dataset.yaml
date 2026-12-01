@@ -1,0 +1,107 @@
+id: respondent_id
+choice: choice
+panel: true
+alternatives:
+  alt1:
+    id: 1
+    avail: av_train
+  alt2:
+    id: 2
+    avail: av_bus
+  alt3:
+    id: 3
+    avail: av_micro
+attributes:
+  ivt:
+    id: 2
+    mapping:
+      alt1: train_tt
+      alt2: bus_tt
+      alt3: micro_tt
+  cost:
+    id: 3
+    mapping:
+      alt1: train_tc
+      alt2: bus_tc
+      alt3: micro_tc
+  headway:
+    id: 4
+    mapping:
+      alt1: train_headway
+      alt2: bus_headway
+      alt3: micro_headway
+  variability:
+    id: 7
+    mapping:
+      alt1: train_arrival_time_variability
+      alt2: bus_arrival_time_variability
+      alt3: micro_arrival_time_variability
+  crowding:
+    id: 6
+    mapping:
+      alt1: train_crowding
+      alt2: bus_crowding
+      alt3: micro_crowding
+covariates:
+  gender:
+    id: 1
+    source: gender
+    type: categorical
+    levels:
+      - 1
+      - 2
+  age:
+    id: 3
+    source: age_cat
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+  income:
+    id: 2
+    source: income_gse
+    type: categorical
+    levels:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+  household_size:
+    id: null
+    source: hh_cat
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  has_license:
+    id: null
+    source: has_licence
+    type: categorical
+    levels:
+      - 1
+      - 2
+  n_cars_household:
+    id: 5
+    source: n_cars_household
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+      - 3
+path_choice_dataset: gonzalez_2026_formatted.csv
+rewards_path: rewards
+ll_null: -4694.15
+ll_linear: -3940.79
+n_obs: 5287
+df_name: Gonzalez2026
+

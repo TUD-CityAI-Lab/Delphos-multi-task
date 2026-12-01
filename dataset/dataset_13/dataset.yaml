@@ -1,0 +1,67 @@
+id: id
+choice: choice
+panel: false
+alternatives:
+  car:
+    id: 1
+    avail: av_car
+  air:
+    id: 2
+    avail: av_air
+  train:
+    id: 3
+    avail: av_train
+  bus:
+    id: 4
+    avail: av_bus
+attributes:
+  cost:
+    id: 3
+    mapping:
+      car: car_cost
+      air: air_cost
+      train: train_cost
+      bus: bus_cost
+  ivt:
+    id: 2
+    mapping:
+      car: car_ivt
+      air: air_ivt
+      train: train_ivt
+      bus: bus_ivt
+  ovt:
+    id: 4
+    mapping:
+      car: car_ovt
+      air: air_ovt
+      train: train_ovt
+      bus: bus_ovt
+  freq:
+    id: 6
+    mapping:
+      car: car_freq
+      air: air_freq
+      train: train_freq
+      bus: bus_freq
+covariates:
+  income:
+    id: 2
+    source: income
+    type: categorical
+    levels:
+      - 1
+      - 2
+  urban:
+    id: null
+    source: urban
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+path_choice_dataset: forinash_koppelman_1993_formatted.csv
+rewards_path: rewards
+ll_null: -5456.205575571419
+ll_linear: -2784.6003070200404
+n_obs: 4324
+df_name: ForinashKoppelman1993

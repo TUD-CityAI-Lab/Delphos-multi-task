@@ -1,0 +1,22 @@
+{
+    "configuration_id": "ds15_boltzmann_temp1.00_time10m",
+    "task_name": "swissmetro",
+    "n_training_datasets": 15,
+    "strategy": "boltzmann",
+    "epsilon": 0.0,
+    "temperature": 1.0,
+    "top_k": 5,
+    "budget_type": "time",
+    "budget_value": 600.0,
+    "seeds_evaluated": [
+        123
+    ],
+    "n_seeds": 1,
+    "best_in_sampleLL_mean": -3742.894199839002,
+    "best_in_sampleLL_std": 0.0,
+    "best_LL_out_sample_mean": -789.1577814785711,
+    "best_LL_out_sample_std": 0.0,
+    "best_test_LLout_mean": -789.1577814785711,
+    "best_train_LLout_mean": -3742.894199839002,
+    "pareto_models_mean": 11.0
+}

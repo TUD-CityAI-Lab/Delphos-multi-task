@@ -1,0 +1,77 @@
+id: id
+choice: choice
+panel: true
+alternatives:
+  left:
+    id: 1
+    avail: av_1
+  right:
+    id: 2
+    avail: av_2
+attributes:
+  time:
+    id: 2
+    mapping:
+      left: TIME_L
+      right: TIME_R
+  cost:
+    id: 3
+    mapping:
+      left: COST_L
+      right: COST_R
+covariates:
+  income:
+    id: 2
+    source: INCOME
+    type: categorical
+    levels:
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+      - 8
+      - 9
+  age:
+    id: 3
+    source: AGE_CAT
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+  purpose:
+    id: 4
+    source: PURPOSE
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+  business:
+    id: 6
+    source: IS_BUSINESS
+    type: categorical
+    levels:
+      - 0
+      - 1
+  education:
+    id: 7
+    source: EDU
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+path_choice_dataset: jong_2014_2009_sp1_formatted.csv
+rewards_path: rewards
+ll_null: -20956.611857049385
+ll_linear: -17108.840871687487
+n_obs: 30234
+df_name: Jong2014_2009_SP1

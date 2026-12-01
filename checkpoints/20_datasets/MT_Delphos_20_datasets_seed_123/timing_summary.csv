@@ -1,0 +1,2 @@
+total_training_time_seconds,nn_training_time_seconds,mnl_estimation_time_seconds,nn_rollout_time_seconds,other_time_seconds,nn_training_time_pct,mnl_estimation_time_pct,nn_rollout_time_pct,episodes,rounds,learn_steps,avg_mnl_time_per_episode,avg_nn_time_per_update
+34018.1457,201.8295,549.9199,8486.5784,33266.3964,0.59,1.62,24.95,200000,10000,10000,0.0027,0.0202

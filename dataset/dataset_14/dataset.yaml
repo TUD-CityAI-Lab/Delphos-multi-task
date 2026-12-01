@@ -1,0 +1,63 @@
+id: id
+choice: choice
+panel: true
+alternatives:
+  route1:
+    id: 1
+    avail: av_1
+  route2:
+    id: 2
+    avail: av_2
+attributes:
+  time:
+    id: 2
+    mapping:
+      route1: tt_1
+      route2: tt_2
+  congestion:
+    id: 7
+    mapping:
+      route1: cong_1
+      route2: cong_2
+covariates:
+  female:
+    id: 1
+    source: female
+    type: categorical
+    levels:
+      - 0
+      - 1
+  income:
+    id: 2
+    source: income
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  age:
+    id: 3
+    source: age
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+  car_access:
+    id: 5
+    source: num_cars
+    type: categorical
+    levels:
+      - 0
+      - 1
+      - 2
+      - 3
+path_choice_dataset: jara_henriquez_2025_formatted.csv
+rewards_path: rewards
+ll_null: -3088.6638365751164
+ll_linear: -2298.185805927634
+n_obs: 4456
+df_name: JaraHenriquez2025

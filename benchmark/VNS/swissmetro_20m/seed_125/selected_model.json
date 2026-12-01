@@ -1,0 +1,24 @@
+{
+  "aic": 8282.602908753564,
+  "attempt": 120,
+  "betas": {
+    "asc1_diff_f1": -0.11470703949809709,
+    "asc1_ref": 0.0821522764469501,
+    "asc2_diff_f1": 0.290466579619374,
+    "asc2_ref": 0.08022371223750013,
+    "b_cost_base": -2.8246023938209226,
+    "b_headway_base_SM_diff_m1": 0.130565481085243,
+    "b_headway_base_SM_ref": -0.7603864655663631,
+    "b_headway_base_TRAIN_diff_m1": -1.4654115451613583,
+    "b_headway_base_TRAIN_ref": 0.0,
+    "b_time_base": -1.2722976446595082
+  },
+  "bic": 8348.577728980015,
+  "configuration": "asc:first;b_cost:no_seg;b_cost_gen_altspec:generic;b_headway:male;b_headway_gen_altspec:altspec;b_seat:no_seg;b_seat_gen_altspec:altspec;b_time:no_seg;b_time_gen_altspec:generic;choice_model:mnl;cost_form_TRAIN:log1p;cost_inclusion_TRAIN:on;headway_form_TRAIN:linear;headway_inclusion_TRAIN:on;seat_form_SM:linear;seat_inclusion_SM:off;time_form_TRAIN:linear;time_inclusion_TRAIN:on",
+  "invalid_reason": null,
+  "log_likelihood": -4131.301454376782,
+  "parameters": 10,
+  "seconds": 1.3588632500031963,
+  "status": "completed",
+  "valid": true
+}

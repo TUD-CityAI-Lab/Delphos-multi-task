@@ -1,0 +1,82 @@
+id: id
+choice: choice
+panel: true
+alternatives:
+  left:
+    id: 1
+    avail: av_1
+  right:
+    id: 2
+    avail: av_2
+attributes:
+  time:
+    id: 2
+    mapping:
+      left: TIME_MIN_L
+      right: TIME_MIN_R
+  cost:
+    id: 3
+    mapping:
+      left: COST_L
+      right: COST_R
+  frequency:
+    id: 4
+    mapping:
+      left: FREQ_L
+      right: FREQ_R
+  crowding:
+    id: 6
+    mapping:
+      left: CRWD_L
+      right: CRWD_R
+covariates:
+  gender:
+    id: 1
+    source: GENDER
+    type: categorical
+    levels:
+      - 1
+      - 2
+  income:
+    id: 2
+    source: INCOME_CLASS
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  age:
+    id: 3
+    source: AGE_CAT
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+  purpose:
+    id: 4
+    source: PURPOSE
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+  education:
+    id: 7
+    source: EDU_LEVEL
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+path_choice_dataset: kim_2024_sp4a_crowding_formatted.csv
+rewards_path: rewards
+ll_null: -2290.158284570059
+ll_linear: -2068.8072362721714
+n_obs: 3304
+df_name: KiM2024_SP4A_Crowding

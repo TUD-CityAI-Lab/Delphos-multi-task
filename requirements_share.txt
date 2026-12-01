@@ -1,0 +1,62 @@
+# ==============================================================================
+# Delphos — Local Machine Requirements (Python + R / Apollo, CPU-Only)
+# ==============================================================================
+#
+# Install Python dependencies directly with:
+#   pip install -r requirement_share.txt
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. PYTHON VERSION (EXACT MATCH)
+# ------------------------------------------------------------------------------
+# Required Python version: Python 3.12.11
+#
+# Create a fresh local environment:
+#   pyenv install 3.12.11
+#   pyenv local 3.12.11
+#   python -m venv .venv
+#   source .venv/bin/activate            # Windows: .venv\Scripts\activate
+#   python --version                     # Must be Python 3.12.11
+#   pip install --upgrade pip setuptools wheel
+#   pip install -r requirement_share.txt
+
+# ------------------------------------------------------------------------------
+# 2. R & APOLLO DEPENDENCIES
+# ------------------------------------------------------------------------------
+# Required R version:
+#   R >= 4.3.0 (verified locally on R 4.5.1)
+#
+# Required R package:
+#   apollo==0.3.7
+#
+# Install Apollo in R (automatically installs its CRAN dependencies):
+#   Rscript -e 'install.packages("apollo", repos="https://cloud.r-project.org")'
+
+# ------------------------------------------------------------------------------
+# 3. PYTHON DEPENDENCIES (Python 3.12.11)
+# ------------------------------------------------------------------------------
+torch==2.8.0
+numpy==2.2.6
+pandas==2.3.3
+PyYAML==6.0.3
+rpy2==3.6.7
+matplotlib==3.10.6
+Jinja2==3.1.6
+ipykernel==6.30.1
+notebook==7.4.7
+
+# ------------------------------------------------------------------------------
+# 4. VERIFICATION SMOKE TEST
+# ------------------------------------------------------------------------------
+#   python - <<'EOF'
+#   import sys, torch, numpy, pandas, yaml, matplotlib, jinja2
+#   import rpy2.robjects as ro
+#   from rpy2.robjects.packages import importr
+#   assert sys.version.split()[0] == "3.12.11", f"Expected 3.12.11, got {sys.version}"
+#   importr("apollo", suppress_messages=True)
+#   print("Python:", sys.version.split()[0])
+#   print("PyTorch:", torch.__version__, "| NumPy:", numpy.__version__, "| Pandas:", pandas.__version__)
+#   print("Matplotlib:", matplotlib.__version__, "| R:", ro.r("R.version.string")[0])
+#   print("Apollo:", ro.r('as.character(packageVersion("apollo"))')[0])
+#   print("Pandas to_latex OK:", bool(pandas.DataFrame({"a": [1]}).to_latex()))
+#   EOF

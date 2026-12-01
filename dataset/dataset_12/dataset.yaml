@@ -1,0 +1,38 @@
+id: id
+choice: choice
+panel: true
+alternatives:
+  alt1:
+    id: 1
+    avail: av_1
+  alt2:
+    id: 2
+    avail: av_2
+attributes:
+  cost:
+    id: 3
+    mapping:
+      alt1: price1
+      alt2: price2
+  time:
+    id: 2
+    mapping:
+      alt1: time1
+      alt2: time2
+  transfer:
+    id: 5
+    mapping:
+      alt1: change1
+      alt2: change2
+  comfort:
+    id: 6
+    mapping:
+      alt1: comfort1
+      alt2: comfort2
+covariates: {}
+path_choice_dataset: ben_akiva_1993_formatted.csv
+rewards_path: rewards
+ll_null: -2030.2280918600798
+ll_linear: -1723.8370331071
+n_obs: 2929
+df_name: BenAkiva1993

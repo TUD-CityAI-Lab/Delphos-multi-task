@@ -1,0 +1,322 @@
+{
+  "0": {
+    "spec_diversity": {
+      "n_unique": 8925,
+      "entropy": 9.017182676928913,
+      "repeated_ratio": 0.1075,
+      "novelty_ratio": 0.8925,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.7384125742271189
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9045186638832092,
+      "std_cosine_sim": 0.057879772037267685,
+      "mean_l2_norm": 3.0850770473480225,
+      "mean_variance_per_dim": 0.013231980614364147
+    }
+  },
+  "1": {
+    "spec_diversity": {
+      "n_unique": 9326,
+      "entropy": 9.092512719310815,
+      "repeated_ratio": 0.0674,
+      "novelty_ratio": 0.9326,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.7457748743056113
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9034337997436523,
+      "std_cosine_sim": 0.05738518387079239,
+      "mean_l2_norm": 3.266106605529785,
+      "mean_variance_per_dim": 0.01517968438565731
+    }
+  },
+  "4": {
+    "spec_diversity": {
+      "n_unique": 8732,
+      "entropy": 8.885241172741964,
+      "repeated_ratio": 0.1268,
+      "novelty_ratio": 0.8732,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.7340916434572731
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9071195721626282,
+      "std_cosine_sim": 0.07570848613977432,
+      "mean_l2_norm": 3.26172137260437,
+      "mean_variance_per_dim": 0.013437836430966854
+    }
+  },
+  "5": {
+    "spec_diversity": {
+      "n_unique": 2498,
+      "entropy": 7.251546732784959,
+      "repeated_ratio": 0.7502,
+      "novelty_ratio": 0.2498,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.4943646355746687
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9118718504905701,
+      "std_cosine_sim": 0.06485689431428909,
+      "mean_l2_norm": 2.9621567726135254,
+      "mean_variance_per_dim": 0.012710615992546082
+    }
+  },
+  "6": {
+    "spec_diversity": {
+      "n_unique": 6179,
+      "entropy": 7.837033096489586,
+      "repeated_ratio": 0.3821,
+      "novelty_ratio": 0.6179,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.7272612404830247
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.8872634768486023,
+      "std_cosine_sim": 0.08439838141202927,
+      "mean_l2_norm": 2.955622673034668,
+      "mean_variance_per_dim": 0.014912395738065243
+    }
+  },
+  "7": {
+    "spec_diversity": {
+      "n_unique": 1422,
+      "entropy": 5.903413925884623,
+      "repeated_ratio": 0.8578,
+      "novelty_ratio": 0.1422,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.4683455373315105
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.8984976410865784,
+      "std_cosine_sim": 0.08115658909082413,
+      "mean_l2_norm": 2.7541987895965576,
+      "mean_variance_per_dim": 0.01294954027980566
+    }
+  },
+  "8": {
+    "spec_diversity": {
+      "n_unique": 8838,
+      "entropy": 8.849044115889836,
+      "repeated_ratio": 0.1162,
+      "novelty_ratio": 0.8838,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.8204758819533853
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9027070999145508,
+      "std_cosine_sim": 0.07063014805316925,
+      "mean_l2_norm": 3.415036678314209,
+      "mean_variance_per_dim": 0.015394975431263447
+    }
+  },
+  "9": {
+    "spec_diversity": {
+      "n_unique": 6918,
+      "entropy": 7.92750534185593,
+      "repeated_ratio": 0.3082,
+      "novelty_ratio": 0.6918,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.6882783318937943
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9196234941482544,
+      "std_cosine_sim": 0.05893520638346672,
+      "mean_l2_norm": 3.4225234985351562,
+      "mean_variance_per_dim": 0.014336471445858479
+    }
+  },
+  "10": {
+    "spec_diversity": {
+      "n_unique": 2601,
+      "entropy": 7.271771073308706,
+      "repeated_ratio": 0.7399,
+      "novelty_ratio": 0.2601,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.5009198600971216
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9115347862243652,
+      "std_cosine_sim": 0.07657384872436523,
+      "mean_l2_norm": 2.9737319946289062,
+      "mean_variance_per_dim": 0.012684398330748081
+    }
+  },
+  "11": {
+    "spec_diversity": {
+      "n_unique": 1171,
+      "entropy": 5.9415963673416226,
+      "repeated_ratio": 0.8829,
+      "novelty_ratio": 0.1171,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.5803531290401762
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.8798483610153198,
+      "std_cosine_sim": 0.07645019888877869,
+      "mean_l2_norm": 2.60958194732666,
+      "mean_variance_per_dim": 0.012742158025503159
+    }
+  },
+  "12": {
+    "spec_diversity": {
+      "n_unique": 4944,
+      "entropy": 7.878918771173175,
+      "repeated_ratio": 0.5056,
+      "novelty_ratio": 0.4944,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.6624121437497297
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.8859347105026245,
+      "std_cosine_sim": 0.07696165889501572,
+      "mean_l2_norm": 2.7406468391418457,
+      "mean_variance_per_dim": 0.013066866435110569
+    }
+  },
+  "13": {
+    "spec_diversity": {
+      "n_unique": 2414,
+      "entropy": 7.154514177892087,
+      "repeated_ratio": 0.7586,
+      "novelty_ratio": 0.2414,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.49649434499005585
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9147544503211975,
+      "std_cosine_sim": 0.06175818666815758,
+      "mean_l2_norm": 2.9715983867645264,
+      "mean_variance_per_dim": 0.012209276668727398
+    }
+  },
+  "14": {
+    "spec_diversity": {
+      "n_unique": 1958,
+      "entropy": 4.322388173745103,
+      "repeated_ratio": 0.8042,
+      "novelty_ratio": 0.1958,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.33514082352679736
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9206013083457947,
+      "std_cosine_sim": 0.0692804828286171,
+      "mean_l2_norm": 3.1670000553131104,
+      "mean_variance_per_dim": 0.012453990057110786
+    }
+  },
+  "15": {
+    "spec_diversity": {
+      "n_unique": 9399,
+      "entropy": 9.103699685750055,
+      "repeated_ratio": 0.0601,
+      "novelty_ratio": 0.9399,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.7372851973480167
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9024916887283325,
+      "std_cosine_sim": 0.06980729103088379,
+      "mean_l2_norm": 3.410792589187622,
+      "mean_variance_per_dim": 0.01462628599256277
+    }
+  },
+  "16": {
+    "spec_diversity": {
+      "n_unique": 6805,
+      "entropy": 8.403510069064893,
+      "repeated_ratio": 0.3195,
+      "novelty_ratio": 0.6805,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.6155320524072628
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9169346690177917,
+      "std_cosine_sim": 0.059138223528862,
+      "mean_l2_norm": 3.287395715713501,
+      "mean_variance_per_dim": 0.012807407416403294
+    }
+  },
+  "17": {
+    "spec_diversity": {
+      "n_unique": 9485,
+      "entropy": 9.118218103164073,
+      "repeated_ratio": 0.0515,
+      "novelty_ratio": 0.9485,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.7454270150550406
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9095981121063232,
+      "std_cosine_sim": 0.05906902998685837,
+      "mean_l2_norm": 3.3977887630462646,
+      "mean_variance_per_dim": 0.014392204582691193
+    }
+  },
+  "18": {
+    "spec_diversity": {
+      "n_unique": 2693,
+      "entropy": 6.690601415703631,
+      "repeated_ratio": 0.7307,
+      "novelty_ratio": 0.2693,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.4864185751908525
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9180647134780884,
+      "std_cosine_sim": 0.06770528852939606,
+      "mean_l2_norm": 3.1417789459228516,
+      "mean_variance_per_dim": 0.012423048727214336
+    }
+  },
+  "19": {
+    "spec_diversity": {
+      "n_unique": 2730,
+      "entropy": 6.7489475011020055,
+      "repeated_ratio": 0.727,
+      "novelty_ratio": 0.273,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.4881477961129461
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9146170020103455,
+      "std_cosine_sim": 0.07831955701112747,
+      "mean_l2_norm": 3.142406463623047,
+      "mean_variance_per_dim": 0.012523201294243336
+    }
+  },
+  "20": {
+    "spec_diversity": {
+      "n_unique": 6760,
+      "entropy": 8.07180686030091,
+      "repeated_ratio": 0.324,
+      "novelty_ratio": 0.676,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.6168580532699774
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.9141185283660889,
+      "std_cosine_sim": 0.06362380087375641,
+      "mean_l2_norm": 3.303213357925415,
+      "mean_variance_per_dim": 0.014238388277590275
+    }
+  },
+  "21": {
+    "spec_diversity": {
+      "n_unique": 9427,
+      "entropy": 9.08787189645745,
+      "repeated_ratio": 0.0573,
+      "novelty_ratio": 0.9427,
+      "n_total": 10000,
+      "avg_pairwise_hamming": 0.8221816799108009
+    },
+    "embedding_stats": {
+      "mean_cosine_sim": 0.907138466835022,
+      "std_cosine_sim": 0.06666930764913559,
+      "mean_l2_norm": 3.411060094833374,
+      "mean_variance_per_dim": 0.01515515148639679
+    }
+  }
+}

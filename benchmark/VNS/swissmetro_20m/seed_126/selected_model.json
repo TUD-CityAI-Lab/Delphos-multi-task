@@ -1,0 +1,27 @@
+{
+  "aic": 8098.843656432271,
+  "attempt": 167,
+  "betas": {
+    "asc1_diff_f1": 0.5168802547885253,
+    "asc1_ref": 0.5203167191932397,
+    "asc2_diff_f1": -0.05663594020034054,
+    "asc2_ref": 0.5224585659026224,
+    "b_cost_base_CAR_diff_p2": 0.2530266287965049,
+    "b_cost_base_CAR_ref": -1.1076467224482314,
+    "b_cost_base_SM_diff_p2": -0.4118991377794434,
+    "b_cost_base_SM_ref": -0.9464727752571436,
+    "b_cost_base_TRAIN_diff_p2": 0.4908414680849563,
+    "b_cost_base_TRAIN_ref": -3.4410539222300183,
+    "b_seat_base": 0.0,
+    "b_time_base_diff_f1": -1.0704524459471694,
+    "b_time_base_ref": -0.7215810165150391
+  },
+  "bic": 8184.610922726657,
+  "configuration": "asc:first;b_cost:purpose;b_cost_gen_altspec:altspec;b_headway:no_seg;b_headway_gen_altspec:generic;b_seat:no_seg;b_seat_gen_altspec:generic;b_time:first;b_time_gen_altspec:generic;choice_model:mnl;cost_form_TRAIN:linear;cost_inclusion_TRAIN:on;headway_form_TRAIN:linear;headway_inclusion_TRAIN:off;seat_form_SM:log1p;seat_inclusion_SM:on;time_form_TRAIN:linear;time_inclusion_TRAIN:on",
+  "invalid_reason": null,
+  "log_likelihood": -4036.4218282161355,
+  "parameters": 13,
+  "seconds": 2.0614282909955364,
+  "status": "completed",
+  "valid": true
+}

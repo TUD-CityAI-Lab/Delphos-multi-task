@@ -1,0 +1,26 @@
+{
+    "configuration_id": "ds10_boltzmann_temp0.50_models400",
+    "task_name": "decisions",
+    "n_training_datasets": 10,
+    "strategy": "boltzmann",
+    "epsilon": 0.0,
+    "temperature": 0.5,
+    "top_k": 5,
+    "budget_type": "models",
+    "budget_value": 400,
+    "seeds_evaluated": [
+        123,
+        124,
+        125,
+        126,
+        127
+    ],
+    "n_seeds": 5,
+    "best_in_sampleLL_mean": -2773.0647688454696,
+    "best_in_sampleLL_std": 0.0,
+    "best_LL_out_sample_mean": -688.6637082263986,
+    "best_LL_out_sample_std": 0.0,
+    "best_test_LLout_mean": -688.6637082263986,
+    "best_train_LLout_mean": -2773.0647688454696,
+    "pareto_models_mean": 16.0
+}

@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Reward databases and associated temporary files
+rewards.sqlite
+rewards.sqlite-shm
+rewards.sqlite-wal
+rewards.sqlite-journal
+
+# Ignore non-Boltzmann inference experiments
+/inference/decisions/*/
+/inference/swissmetro/*/
+
+# Retain Boltzmann inference experiments
+!/inference/decisions/*boltzmann*/
+!/inference/swissmetro/*boltzmann*/
+
+# macOS system files
+.DS_Store
+.DS_Store?
+._*
+
+

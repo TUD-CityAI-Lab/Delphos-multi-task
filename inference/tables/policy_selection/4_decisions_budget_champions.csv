@@ -1,0 +1,29 @@
+Budget,Strategy,Champion Config,OOS-LL (𝜇±𝜎),Pareto Models (𝜇±𝜎),Conv. models (𝜇±𝜎),Wall Time (s)
+100 models,Boltzmann,tau=0.05,-721.37 ± 7.21,12 ± 2,100 ± 0,661.1
+100 models,Stochastic,eps=0.30,-722.81 ± 3.85,11 ± 1,100 ± 0,629.9
+100 models,Topk,"k=10, tau=0.50",-720.55 ± 9.67,12 ± 4,100 ± 0,501.0
+100 models,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,9.5
+200 models,Boltzmann,tau=0.05,-717.91 ± 7.67,13 ± 3,200 ± 0,1106.9
+200 models,Stochastic,eps=0.30,-721.58 ± 4.68,13 ± 2,200 ± 0,1238.5
+200 models,Topk,"k=10, tau=0.50",-719.14 ± 8.21,13 ± 4,200 ± 0,2189.8
+200 models,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,9.7
+400 models,Boltzmann,tau=0.05,-716.67 ± 7.13,16 ± 3,400 ± 0,1882.0
+400 models,Stochastic,eps=0.30,-715.74 ± 6.06,16 ± 2,400 ± 0,2702.8
+400 models,Topk,"k=10, tau=0.50",-719.62 ± 9.25,18 ± 4,400 ± 0,3042.7
+400 models,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,10.5
+5 min,Boltzmann,tau=0.05,-724.89 ± 9.33,9 ± 2,64 ± 19,357.1
+5 min,Stochastic,eps=0.30,-734.10 ± 8.14,9 ± 1,65 ± 17,347.0
+5 min,Topk,"k=10, tau=0.50",-720.65 ± 9.72,11 ± 2,77 ± 10,343.0
+5 min,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,8.1
+10 min,Boltzmann,tau=0.05,-720.25 ± 6.83,12 ± 2,130 ± 23,680.1
+10 min,Stochastic,eps=0.30,-727.79 ± 4.03,11 ± 2,115 ± 31,654.7
+10 min,Topk,"k=10, tau=0.50",-720.54 ± 9.69,12 ± 4,133 ± 15,660.6
+10 min,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,11.0
+15 min,Boltzmann,tau=0.05,-718.57 ± 6.65,13 ± 2,191 ± 29,997.9
+15 min,Stochastic,eps=0.30,-722.81 ± 3.85,12 ± 1,173 ± 36,974.9
+15 min,Topk,"k=10, tau=0.50",-720.68 ± 9.88,13 ± 5,175 ± 32,962.3
+15 min,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,11.1
+20 min,Boltzmann,tau=0.05,-717.14 ± 7.38,14 ± 3,252 ± 23,1273.8
+20 min,Stochastic,eps=0.30,-718.33 ± 4.72,14 ± 1,235 ± 58,1293.9
+20 min,Topk,"k=10, tau=0.50",-719.06 ± 8.00,14 ± 5,206 ± 41,1269.7
+20 min,Greedy,Deterministic,-814.32 ± 43.30,0 ± 1,0 ± 1,11.8

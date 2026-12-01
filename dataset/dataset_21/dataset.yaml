@@ -1,0 +1,86 @@
+id: id
+choice: choice
+panel: true
+alternatives:
+  alt1:
+    id: 1
+    avail: av_1
+  alt2:
+    id: 2
+    avail: av_2
+  alt3:
+    id: 3
+    avail: av_3
+attributes:
+  time:
+    id: 2
+    mapping:
+      alt1: alt1_tt
+      alt2: alt2_tt
+      alt3: alt3_tt
+  cost:
+    id: 3
+    mapping:
+      alt1: alt1_tc
+      alt2: alt2_tc
+      alt3: alt3_tc
+  transfers:
+    id: 5
+    mapping:
+      alt1: alt1_tr
+      alt2: alt2_tr
+      alt3: alt3_tr
+covariates:
+  gender:
+    id: 1
+    source: gen
+    type: categorical
+    levels:
+      - 1
+      - 2
+  income:
+    id: 2
+    source: inc
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  age:
+    id: 3
+    source: age
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+      - 7
+  car_access:
+    id: 5
+    source: car_o
+    type: categorical
+    levels:
+      - 1
+      - 2
+  education:
+    id: 7
+    source: edu
+    type: categorical
+    levels:
+      - 1
+      - 2
+      - 3
+      - 4
+path_choice_dataset: beger_2026_formatted.csv
+rewards_path: rewards
+ll_null: -7526.586071850785
+ll_linear: -7468.878709320959
+n_obs: 6851
+df_name: Beger2026
+
