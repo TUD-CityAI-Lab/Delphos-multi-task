@@ -21,7 +21,7 @@ from inference.inference_utils import setup_inference_trainer, get_inference_tas
 # =============================================================================
 # Configuration
 # =============================================================================
-_CHECKPOINT = "checkpoints/20_datasets/MT_Delphos_20_datasets_seed_123_final_inference/latest_checkpoint.pt"
+_CHECKPOINT = "checkpoints/20_datasets/MT_Delphos_20_datasets_seed_123/latest_checkpoint.pt"
 _STRATEGY = "topk"                                   # choices: 'greedy', 'boltzmann', 'topk', 'stochastic'
 _N_MODELS = None                                        # target number of converged unique models (or None to run by time)
 _MAX_ATTEMPTS = None                                    # maximum proposal attempts budget (or None to run by time)
